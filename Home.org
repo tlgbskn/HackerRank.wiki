@@ -1,28 +1,21 @@
 * HackerRank Problem Solutions Wiki
-** Introduction
+*** Introduction
 Welcome to the GitHub repository dedicated to providing solutions for HackerRank problems! This repository aims to help those who are looking to improve their coding skills, prepare for interviews, or understand various programming challenges. Feel free to contribute and optimize the solutions.
 
-** Table of Contents
- * Introduction
-*  Getting Started
-*  Repository Structure
-*  How to Contribute
-*  Coding Guidelines
-*  FAQ
-*  Contact
 
-* Getting Started
-* Prerequisites
+*** Getting Started
+*** Prerequisites
 Basic understanding of programming languages used in this repository (e.g., Python, C++, Java).
 A GitHub account to fork and clone the repository.
-* Installation
+*** Installation
 Fork this repository to your GitHub account.
 Clone the forked repository to your local machine.
 bash
 
-*git clone https://github.com/your-username/HackerRank-Solutions.git*
-Repository Structure
+git clone https://github.com/your-username/HackerRank-Solutions.git
+*** Repository Structure
 The repository is organized by the domains and sub-domains as they appear on HackerRank. Each folder contains the problem statement and the solution.
+
 
 
 HackerRank-Solutions/
@@ -35,73 +28,26 @@ HackerRank-Solutions/
 │   ├── Linked Lists/
 │   └── ...
 └── README.md
-
-** How to Contribute
+*** How to Contribute
 Fork the repository.
 Create a new branch for each solution or feature.
 Commit your changes.
 Create a pull request.
 For detailed steps, check out the Contribution Guide.
 
-** Coding Guidelines
+*** Coding Guidelines
 Write clean and well-commented code.
 Include the problem statement at the top of each file.
 Test your solution thoroughly before committing.
-** FAQ
+FAQ
 Q: Can I contribute solutions in different programming languages?
 
 A: Absolutely! The more, the merrier.
 
-Contact
+*** Contact
 For any queries or suggestions, feel free to open an issue or reach out via email.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+You can copy this outline into your GitHub repository's Wiki section. Feel free to modify it according to your needs.
 
 
 
