@@ -39,10 +39,9 @@ For detailed steps, check out the Contribution Guide.
 Write clean and well-commented code.
 Include the problem statement at the top of each file.
 Test your solution thoroughly before committing.
-FAQ
-Q: Can I contribute solutions in different programming languages?
-
-A: Absolutely! The more, the merrier.
+*** FAQ
+*** Q: Can I contribute solutions in different programming languages?
+*** A: Absolutely! The more, the merrier.
 
 *** Contact
 For any queries or suggestions, feel free to open an issue or reach out via email.
